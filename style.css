@@ -1,0 +1,53 @@
+body {
+
+    background-color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+
+}
+
+header {
+    color: azure;
+}
+
+nav {
+
+    color: blue;
+}
+
+a {
+    color: beige;
+}
+
+h2 {
+
+    color: bisque;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+}
+
+h3 {
+    color: beige;
+    font-family:  Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 15;
+}
+
+.card { background-color: lightskyblue;}
+
+footer{
+
+    color: blue;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: small;
+}
+
+button{
+
+    background-color: aquamarine;
+    color: blanchedalmond;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
